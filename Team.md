@@ -23,7 +23,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
 | Olivia Pop | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
-| Vlad Moldovan | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
+| Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | Iulia Heresanu | [iuliah_telenav](http://www.openstreetmap.org/user/iuliah_telenav) | 
 | Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
 | Martijn van Exel      | [mvexel](http://www.openstreetmap.org/user/mvexel)      | 
