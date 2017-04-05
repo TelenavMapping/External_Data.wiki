@@ -22,6 +22,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
 | George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
 | Olivia Pop | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
+| Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
 | Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | Iulia Heresanu | [iuliah_telenav](http://www.openstreetmap.org/user/iuliah_telenav) | 
