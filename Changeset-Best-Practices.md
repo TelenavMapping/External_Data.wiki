@@ -1,5 +1,6 @@
 ### What are changesets?
 A changeset consists of a group of changes made by a single user over a short period of time. One changeset may include additions of new elements to OSM, the addition of new tags to existing elements, changes to tag values of elements, deletion of tags and also deletion of elements.
+![ch5](https://cloud.githubusercontent.com/assets/24428741/25373017/a13092f2-29a0-11e7-9a31-372ab3f813b1.JPG)
 
 ### Changeset comments
 Why do we use changeset comments?
