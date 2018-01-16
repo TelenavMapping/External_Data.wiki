@@ -30,4 +30,4 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Ionut Radu | [ionutr2_telenav](http://www.openstreetmap.org/user/ionutr2_telenav) | 
 | Ioana Moldovan | [ioanam_telenav](http://www.openstreetmap.org/user/ioanam_telenav) | 
 | Martijn van Exel      | [mvexel](http://www.openstreetmap.org/user/mvexel)      | 
-| Catalina Dascalu | [ioanam_telenav](http://www.openstreetmap.org/user/catalinad_telenav) | 
+| Catalina Dascalu | [ioanam_telenav](https://www.openstreetmap.org/user/catalinad_telenav) | 
