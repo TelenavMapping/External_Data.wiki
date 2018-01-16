@@ -31,3 +31,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Ioana Moldovan | [ioanam_telenav](http://www.openstreetmap.org/user/ioanam_telenav) | 
 | Martijn van Exel      | [mvexel](http://www.openstreetmap.org/user/mvexel)      | 
 | Catalina Dascalu | [catalinad_telenav](https://www.openstreetmap.org/user/catalinad_telenav) | 
+| *Manuela Butuc | [manuelab_telenav](https://www.openstreetmap.org/user/manuelab_telenav)| 
+| *Iulia Heresanu | [iuliah_telenav](https://www.openstreetmap.org/user/iuliah_telenav)| 
+
+* former editors
