@@ -5,7 +5,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Gabriela Sinka | [gabis_telenav](http://www.openstreetmap.org/user/gabis_telenav) | 
 | Marina Deac | [marinad_telenav](http://www.openstreetmap.org/user/marinad_telenav) |
 | Mihai Iepure | [mihaii_telenav](http://www.openstreetmap.org/user/mihaii_telenav) |
-| Manuela Butuc | [manuelab_telenav](http://www.openstreetmap.org/user/manuelab_telenav) | 
 | Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) | 
 | Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) | 
 | Lacramioara Maghiar | [lacram_telenav](http://www.openstreetmap.org/user/lacram_telenav) | 
@@ -25,10 +24,10 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
 | Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
-| Iulia Heresanu | [iuliah_telenav](http://www.openstreetmap.org/user/iuliah_telenav) | 
 | Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
 | Daniela Rus | [danielar_telenav](http://www.openstreetmap.org/user/danielar_telenav) | 
 | Teodora Borodan | [teodorab_telenav](http://www.openstreetmap.org/user/teodorab_telenav) | 
 | Ionut Radu | [ionutr2_telenav](http://www.openstreetmap.org/user/ionutr2_telenav) | 
 | Ioana Moldovan | [ioanam_telenav](http://www.openstreetmap.org/user/ioanam_telenav) | 
 | Martijn van Exel      | [mvexel](http://www.openstreetmap.org/user/mvexel)      | 
+| Catalina Dascalu | [ioanam_telenav](http://www.openstreetmap.org/user/catalinad_telenav) | 
