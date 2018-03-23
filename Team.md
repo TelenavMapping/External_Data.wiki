@@ -23,7 +23,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
-| Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
+| **Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
 | Daniela Rus | [danielar_telenav](http://www.openstreetmap.org/user/danielar_telenav) | 
 | Teodora Borodan | [teodorab_telenav](http://www.openstreetmap.org/user/teodorab_telenav) | 
