@@ -19,7 +19,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Andrei Sima | [andreis_telenav](http://www.openstreetmap.org/user/andreis_telenav) | 
 | Ionut Rus | [ionutr_telenav](http://www.openstreetmap.org/user/ionutr_telenav) | 
 | Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
-| George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
+| **George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
 | Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
