@@ -8,7 +8,6 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) | 
 | Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) | 
 | Lacramioara Maghiar | [lacram_telenav](http://www.openstreetmap.org/user/lacram_telenav) | 
-| Simona Pop | [simonap_telenav](http://www.openstreetmap.org/user/simonap_telenav) | 
 | Istvan Vincze | [istvanv_telenav](http://www.openstreetmap.org/user/istvanv_telenav) | 
 | Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
 | Marian Poara | [marianp_telenav](http://www.openstreetmap.org/user/marianp_telenav) | 
