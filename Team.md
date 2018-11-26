@@ -5,8 +5,7 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Gabriela Sinka | [gabis_telenav](http://www.openstreetmap.org/user/gabis_telenav) | 
 | Marina Deac | [marinad_telenav](http://www.openstreetmap.org/user/marinad_telenav) |
 | Mihai Iepure | [mihaii_telenav](http://www.openstreetmap.org/user/mihaii_telenav) |
-| Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) | 
-| Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) | 
+| Armin Gheorghina | [arming_telenav](http://www.openstreetmap.org/user/arming_telenav) |  
 | Lacramioara Maghiar | [lacram_telenav](http://www.openstreetmap.org/user/lacram_telenav) | 
 | Istvan Vincze | [istvanv_telenav](http://www.openstreetmap.org/user/istvanv_telenav) | 
 | Lorand Rat | [lorandr_telenav](http://www.openstreetmap.org/user/lorandr_telenav) | 
@@ -33,5 +32,8 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Danut Andron | [danuta_telenav](https://www.openstreetmap.org/user/danuta_telenav) |
 | **Manuela Butuc | [manuelab_telenav](https://www.openstreetmap.org/user/manuelab_telenav)| 
 | **Iulia Heresanu | [iuliah_telenav](https://www.openstreetmap.org/user/iuliah_telenav)| 
+| **Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) |
+| **Simona Pop | [simonap_telenav](http://www.openstreetmap.org/user/simonap_telenav) |
+
 
 **former editors
