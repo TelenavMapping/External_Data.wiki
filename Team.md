@@ -17,11 +17,9 @@ Here are the members of the Telenav mapping team. There is more information on t
 | Andrei Sima | [andreis_telenav](http://www.openstreetmap.org/user/andreis_telenav) | 
 | Ionut Rus | [ionutr_telenav](http://www.openstreetmap.org/user/ionutr_telenav) | 
 | Ina Humeniuc | [inah_telenav](http://www.openstreetmap.org/user/inah_telenav) | 
-| **George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
 | Olivia Pasca | [oliviap_telenav](http://www.openstreetmap.org/user/oliviap_telenav) | 
 | Bianca Hambasan | [biancah_telenav](http://www.openstreetmap.org/user/biancah_telenav) |
 | Petra Rajka | [petrar_telenav](http://www.openstreetmap.org/user/petrar_telenav) | 
-| **Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
 | Corina Govor | [corinag_telenav](http://www.openstreetmap.org/user/corinag_telenav) | 
 | Daniela Rus | [danielar_telenav](http://www.openstreetmap.org/user/danielar_telenav) | 
 | Teodora Borodan | [teodorab_telenav](http://www.openstreetmap.org/user/teodorab_telenav) | 
@@ -34,6 +32,8 @@ Here are the members of the Telenav mapping team. There is more information on t
 | **Iulia Heresanu | [iuliah_telenav](https://www.openstreetmap.org/user/iuliah_telenav)| 
 | **Florin Badita | [florinbadita_telenav](http://www.openstreetmap.org/user/florinbadita_telenav) |
 | **Simona Pop | [simonap_telenav](http://www.openstreetmap.org/user/simonap_telenav) |
+| **Vlad Moldovan | [vladm_telenav](http://www.openstreetmap.org/user/vladm_telenav) | 
+| **George Susanu | [georges_telenav](http://www.openstreetmap.org/user/georges_telenav) | 
 
 
 **former editors
